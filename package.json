@@ -1,0 +1,23 @@
+{
+  "name": "agente-marca",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "predev": "node scripts/sync-presets.js",
+    "dev": "next dev",
+    "prebuild": "node scripts/sync-presets.js",
+    "build": "next build",
+    "start": "next start",
+    "sync-presets": "node scripts/sync-presets.js"
+  },
+  "dependencies": {
+    "@ai-sdk/google": "1.2.22",
+    "ai": "4.3.19",
+    "next": "16.3.1",
+    "node-vibrant": "4.0.4",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "zod": "3.25.76"
+  }
+}
